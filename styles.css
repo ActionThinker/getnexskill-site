@@ -271,3 +271,21 @@ footer .meta{text-align:center;font-size:12.5px;color:rgba(245,242,237,.5);lette
 @media(max-width:600px){
   .lvl-grid{grid-template-columns:1fr}
 }
+
+/* app page · 核心理念 + 预览占位 */
+.philo{text-align:center;font-size:27px;color:var(--tea);font-weight:800;letter-spacing:4px;margin:30px auto 0;max-width:760px;line-height:1.8}
+.philo::before,.philo::after{content:"";display:block;width:44px;height:3px;background:var(--copper);margin:20px auto}
+.preview-band{background:linear-gradient(160deg,var(--tea-dark) 0%,var(--tea) 70%)}
+.preview-band .sec-head h2{color:var(--warm)}
+.preview-band .sec-head p{color:rgba(245,242,237,.75)}
+.preview-window{max-width:920px;margin:0 auto;background:var(--paper);border-radius:14px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.35)}
+.p-bar{display:flex;align-items:center;gap:8px;background:var(--copper-pale);border-bottom:1px solid var(--line);padding:10px 16px}
+.p-bar span{width:11px;height:11px;border-radius:50%;background:var(--copper-light)}
+.p-bar span:nth-child(2){background:var(--copper)}
+.p-bar span:nth-child(3){background:var(--tea)}
+.p-bar em{font-style:normal;margin-left:auto;font-size:12.5px;color:var(--muted);letter-spacing:1px}
+.preview-window img{width:100%;display:block}
+.p-note{text-align:center;color:rgba(245,242,237,.65);font-size:13px;margin-top:14px;letter-spacing:1px}
+@media(max-width:600px){
+  .philo{font-size:20px;letter-spacing:2px}
+}
