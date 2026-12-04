@@ -312,7 +312,7 @@ footer .meta{text-align:center;font-size:12.5px;color:rgba(245,242,237,.5);lette
 .cmp-light .cmp-arrow{color:var(--muted);font-size:19px;flex-shrink:0;align-self:center}
 .cmp-light .cmp-row.new .cmp-arrow{color:var(--copper)}
 /* learn page · 杂志阅读风格 */
-.mag-cover{padding:84px 0 70px}
+.mag-cover{padding:104px 0 96px}
 .mag-kicker{font-size:12.5px;letter-spacing:5px;color:var(--copper-light);font-weight:700}
 .mag-index{margin-top:30px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
 .mag-index a{border:1px solid rgba(245,242,237,.35);border-radius:16px;padding:5px 15px;font-size:13px;color:rgba(245,242,237,.85);letter-spacing:1px}
