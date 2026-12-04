@@ -272,9 +272,15 @@ footer .meta{text-align:center;font-size:12.5px;color:rgba(245,242,237,.5);lette
   .lvl-grid{grid-template-columns:1fr}
 }
 
-/* app page · 核心理念 + 预览占位 */
-.philo{text-align:center;font-size:27px;color:var(--tea);font-weight:800;letter-spacing:4px;margin:30px auto 0;max-width:760px;line-height:1.8}
-.philo::before,.philo::after{content:"";display:block;width:44px;height:3px;background:var(--copper);margin:20px auto}
+/* app page · 核心理念（手写签名）+ 预览占位 */
+@font-face{
+  font-family:"MaShanZheng";
+  src:url("assets/fonts/mashanzheng-subset.woff2") format("woff2");
+  font-display:swap;
+  unicode-range:U+3002,U+4EBA,U+5668,U+5F52,U+673A,U+7684,U+8BA9,U+FF0C;
+}
+.philo{text-align:center;font-family:"MaShanZheng","Kaiti SC","STKaiti","KaiTi",serif;font-size:46px;color:var(--tea);line-height:2.15;letter-spacing:6px;margin:76px auto 8px;padding:14px 0 0;max-width:760px;font-weight:400}
+.philo .seal{display:inline-block;width:16px;height:16px;background:var(--copper);border-radius:3px;margin-left:16px;vertical-align:baseline;position:relative;top:-8px}
 .preview-band{background:linear-gradient(160deg,var(--tea-dark) 0%,var(--tea) 70%)}
 .preview-band .sec-head h2{color:var(--warm)}
 .preview-band .sec-head p{color:rgba(245,242,237,.75)}
@@ -287,7 +293,7 @@ footer .meta{text-align:center;font-size:12.5px;color:rgba(245,242,237,.5);lette
 .preview-window img{width:100%;display:block}
 .p-note{text-align:center;color:rgba(245,242,237,.65);font-size:13px;margin-top:14px;letter-spacing:1px}
 @media(max-width:600px){
-  .philo{font-size:20px;letter-spacing:2px}
+  .philo{font-size:31px;letter-spacing:4px}
 }
 
 /* app page · 浅色对比图（问题→解法） */
