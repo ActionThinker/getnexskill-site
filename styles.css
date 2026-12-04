@@ -310,6 +310,21 @@ footer .meta{text-align:center;font-size:12.5px;color:rgba(245,242,237,.5);lette
 .cmp-light .cmp-row.new .cmp-node b{color:var(--copper-dark)}
 .cmp-light .cmp-arrow{color:var(--muted);font-size:19px;flex-shrink:0;align-self:center}
 .cmp-light .cmp-row.new .cmp-arrow{color:var(--copper)}
+/* app page · 四种用法 */
+.user-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.user-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 22px;transition:transform .18s ease,box-shadow .18s ease}
+.user-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(30,61,50,.12)}
+.user-card .u-num{font-size:14px;font-weight:800;color:var(--copper);letter-spacing:2px}
+.user-card h3{font-size:16.5px;color:var(--tea);margin:8px 0 10px;line-height:1.4}
+.user-card p{font-size:13.8px;color:var(--muted);line-height:1.7;margin-bottom:14px}
+.user-card .u-go{display:inline-block;font-size:13.5px;font-weight:700;color:var(--copper-dark);letter-spacing:.5px}
+@media(max-width:900px){
+  .user-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .user-grid{grid-template-columns:1fr}
+}
+
 /* app page · 故事原点 */
 .origin-flow{display:flex;align-items:stretch;margin-top:8px}
 .origin-node{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 22px;position:relative}
