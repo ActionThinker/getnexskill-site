@@ -1,6 +1,8 @@
 # GetNexSkill robots.txt
 # AI-Native site: allow search bots, block training crawlers & scrapers
-# Last updated: 2026-11-27
+# Last updated: 2026-12-05
+# Note: Bytespider (ByteDance / 豆包 search) allowed by owner decision 2026-12-05
+# for AI search visibility; pages keep meta noai/noimageai as a no-training signal.
 
 # ── ALLOW: AI Search / Retrieval Bots (GEO) ──
 User-agent: OAI-SearchBot
@@ -35,9 +37,6 @@ User-agent: Applebot-Extended
 Disallow: /
 
 User-agent: CCBot
-Disallow: /
-
-User-agent: Bytespider
 Disallow: /
 
 User-agent: Meta-ExternalAgent

@@ -1,5 +1,43 @@
 {
   "llms": [
     "https://getnexskill.com/llms.txt"
-  ]
+  ],
+  "ai": {
+    "name": "GetNexSkill",
+    "url": "https://getnexskill.com/",
+    "description": "WorkBuddy 培训与企业级 AI 培训服务品牌，ActionThinker 出品。面向企业团队、企业管理团队、人力资源部门、OPC 超级个体与 AI 创业者。",
+    "capabilities": [
+      "WorkBuddy 培训与企业级 AI 培训",
+      "学习指南与按角色的学习路径参考",
+      "线上课程策展（联合 Botlearn）",
+      "Buddy 应用（已通过 WorkBuddy 官方审核，内测中，暂未对外开通）"
+    ],
+    "contentEndpoints": [
+      { "path": "/llms.txt", "description": "AI Agent 站点摘要" },
+      { "path": "/llms-full.txt", "description": "完整内容 Markdown 摘要" },
+      { "path": "/sitemap.xml", "description": "站点地图" },
+      { "path": "/learn.html", "description": "学习路径总览（5 类角色）" }
+    ],
+    "aiDisclosure": {
+      "standard": "EU AI Act Article 50",
+      "status": "ai-assisted",
+      "system": "Claude by Anthropic",
+      "operator": "ActionThinker"
+    },
+    "brand": {
+      "parent": "ActionThinker",
+      "contactEmail": "hello@getnexskill.com",
+      "contactForm": "https://ccn55aj1tkxl.feishu.cn/share/base/shrcnWCeOrCm6tKA99r1WA0hCdc"
+    },
+    "targetChannels": [
+      "WorkBuddy",
+      "千问",
+      "MiniMax",
+      "豆包",
+      "DeepSeek",
+      "元宝",
+      "Kimi",
+      "Perplexity"
+    ]
+  }
 }

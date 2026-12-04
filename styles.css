@@ -325,3 +325,39 @@ footer .meta{text-align:center;font-size:12.5px;color:rgba(245,242,237,.5);lette
   .cmp-light .cmp-row{flex-wrap:wrap}
   .cmp-light .cmp-tag{width:100%;text-align:left}
 }
+
+/* GEO guide pages · 2026-12 */
+html{scroll-padding-top:80px}
+.guide-hero{padding:64px 0 52px}
+.guide-hero h1{font-size:31px;line-height:1.45;letter-spacing:2px;max-width:900px;margin:0 auto}
+.guide-hero .sub{max-width:760px}
+.guide-body{padding:46px 0 76px}
+.breadcrumb{font-size:13px;color:var(--muted);margin:0 0 22px}
+.breadcrumb a{color:var(--copper-dark)}
+.breadcrumb span{color:var(--muted)}
+.article{max-width:820px;margin:0 auto}
+.article h2{font-size:23px;line-height:1.5;color:var(--tea);letter-spacing:1px;margin:38px 0 12px}
+.article h3{font-size:17.5px;color:var(--tea);margin:24px 0 8px}
+.article p{color:var(--ink);margin-bottom:14px}
+.article ul,.article ol{margin:0 0 16px 1.2em;padding-left:1.1em}
+.article li{margin-bottom:8px}
+.article p b,.article li b{color:var(--tea)}
+.answer-box{margin:0 0 18px;font-size:15.5px}
+.guide-meta{font-size:12.5px;color:var(--muted);letter-spacing:.5px;margin:0 0 10px}
+.table-wrap{overflow-x:auto;margin:18px 0 24px}
+.deco-table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.65}
+.deco-table th,.deco-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.deco-table th{background:var(--tea);color:var(--warm);font-weight:700;white-space:nowrap}
+.deco-table tr:nth-child(even) td{background:var(--paper)}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:0 0 14px;font-size:13px}
+.footer-links a{color:var(--copper-light)}
+.footer-links a:hover{color:var(--warm)}
+.card-link{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:700;color:var(--copper-dark)}
+.persona-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.persona-row a{background:var(--copper-pale);border:1px solid var(--copper-light);color:var(--copper-dark);border-radius:18px;padding:6px 16px;font-size:13.5px;font-weight:600}
+.persona-row a:hover{background:var(--paper)}
+@media(max-width:600px){
+  .guide-hero{padding:48px 0 40px}
+  .guide-hero h1{font-size:25px;letter-spacing:1px}
+  .article h2{font-size:20px}
+}
