@@ -289,3 +289,31 @@ footer .meta{text-align:center;font-size:12.5px;color:rgba(245,242,237,.5);lette
 @media(max-width:600px){
   .philo{font-size:20px;letter-spacing:2px}
 }
+
+/* app page · 浅色对比图（问题→解法） */
+.cmp-light{display:flex;flex-direction:column;gap:16px;max-width:920px;margin:0 auto}
+.cmp-light .cmp-row{display:flex;align-items:stretch;gap:10px;flex-wrap:nowrap}
+.cmp-light .cmp-tag{font-size:13px;letter-spacing:2px;font-weight:700;flex-shrink:0;width:72px;align-self:center;text-align:left}
+.cmp-light .cmp-row.old .cmp-tag{color:var(--muted)}
+.cmp-light .cmp-row.new .cmp-tag{color:var(--copper-dark)}
+.cmp-light .cmp-node{border-radius:12px;padding:16px 20px;font-size:15px;text-align:center;line-height:1.5;flex:1;min-width:0}
+.cmp-light .cmp-row.old .cmp-node{background:var(--warm);border:1px dashed #B9B2A4;color:var(--muted)}
+.cmp-light .cmp-row.new .cmp-node{background:var(--paper);border:1px solid var(--copper);color:var(--tea);font-weight:700;box-shadow:0 10px 24px rgba(30,61,50,.10)}
+.cmp-light .cmp-row.new .cmp-node b{color:var(--copper-dark)}
+.cmp-light .cmp-arrow{color:var(--muted);font-size:19px;flex-shrink:0;align-self:center}
+.cmp-light .cmp-row.new .cmp-arrow{color:var(--copper)}
+/* app page · 故事原点 */
+.origin-flow{display:flex;align-items:stretch;margin-top:8px}
+.origin-node{flex:1;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 22px;position:relative}
+.origin-node .o-num{font-size:14px;font-weight:800;color:var(--copper);letter-spacing:2px}
+.origin-node h3{font-size:18px;color:var(--tea);margin:6px 0 8px}
+.origin-node p{font-size:14px;color:var(--muted);line-height:1.75}
+.o-arrow{align-self:center;color:var(--copper);font-size:24px;padding:0 10px;flex-shrink:0;font-weight:700}
+@media(max-width:900px){
+  .origin-flow{flex-direction:column}
+  .o-arrow{transform:rotate(90deg);padding:2px 0}
+}
+@media(max-width:600px){
+  .cmp-light .cmp-row{flex-wrap:wrap}
+  .cmp-light .cmp-tag{width:100%;text-align:left}
+}
