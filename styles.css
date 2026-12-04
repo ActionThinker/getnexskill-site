@@ -129,3 +129,34 @@ footer .meta{text-align:center;font-size:12.5px;color:rgba(245,242,237,.5);lette
   .g2,.g3,.g4{grid-template-columns:1fr}
   footer .sites{grid-template-columns:1fr}
 }
+
+/* online curation page */
+.cc{display:flex;gap:26px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:22px;align-items:flex-start}
+.cc>img{width:262px;flex-shrink:0;border-radius:10px;border:1px solid var(--line)}
+.cc-body{flex:1;min-width:0}
+.cc-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cc-head h3{font-size:19px;color:var(--tea)}
+.cc-chip{font-size:12px;border-radius:14px;padding:2px 12px;letter-spacing:1px;white-space:nowrap}
+.cc-chip.dev{background:var(--copper);color:#fff}
+.cc-chip.pick{background:var(--copper-pale);border:1px solid var(--copper-light);color:var(--copper-dark)}
+.cc-price{font-size:21px;font-weight:800;color:var(--copper-dark)}
+.cc-note{border-left:3px solid var(--copper);background:var(--copper-pale);border-radius:0 10px 10px 0;padding:10px 14px;margin:12px 0;font-size:14.5px}
+.cc-note b{color:var(--tea)}
+.cc-vals{margin:0 0 10px 18px}
+.cc-vals li{font-size:14px;color:var(--muted);margin-bottom:5px}
+.cc-vals li::marker{color:var(--copper)}
+.cc-fit{font-size:13.5px;color:var(--muted);margin-bottom:18px}
+.cc-fit b{color:var(--tea)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:20px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:26px 20px;text-align:center}
+.step .n{width:42px;height:42px;line-height:42px;margin:0 auto 12px;background:var(--tea);color:var(--warm);border-radius:50%;font-weight:800;font-size:18px}
+.step h3{font-size:16.5px;color:var(--tea);margin-bottom:8px}
+.step p{font-size:14px;color:var(--muted)}
+.warn{border-left:3px solid #B3543C;background:#FBF0EC;border-radius:0 10px 10px 0;padding:14px 18px;font-size:14.5px;color:var(--ink)}
+.warn b{color:#8F3E2A}
+.curator{text-align:center;font-size:12.5px;color:var(--muted);margin-top:26px;line-height:2}
+@media(max-width:900px){
+  .cc{flex-direction:column}
+  .cc>img{width:100%;max-width:420px;margin:0 auto}
+  .steps{grid-template-columns:1fr}
+}
