@@ -311,6 +311,46 @@ footer .meta{text-align:center;font-size:12.5px;color:rgba(245,242,237,.5);lette
 .cmp-light .cmp-row.new .cmp-node b{color:var(--copper-dark)}
 .cmp-light .cmp-arrow{color:var(--muted);font-size:19px;flex-shrink:0;align-self:center}
 .cmp-light .cmp-row.new .cmp-arrow{color:var(--copper)}
+/* learn page · 杂志阅读风格 */
+.mag-cover{padding:84px 0 70px}
+.mag-kicker{font-size:12.5px;letter-spacing:5px;color:var(--copper-light);font-weight:700}
+.mag-index{margin-top:30px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.mag-index a{border:1px solid rgba(245,242,237,.35);border-radius:16px;padding:5px 15px;font-size:13px;color:rgba(245,242,237,.85);letter-spacing:1px}
+.mag-index a:hover{color:var(--copper-light);border-color:var(--copper-light)}
+.mag-body{max-width:780px;margin:0 auto;padding:60px 24px 40px}
+.mag-editor{border-left:3px solid var(--copper);background:var(--copper-pale);padding:22px 26px;border-radius:0 14px 14px 0;font-size:15.5px;line-height:2;color:var(--ink)}
+.mag-editor b{color:var(--tea)}
+.mag-chapter{margin:76px 0}
+.mag-ch-num{font-size:13px;letter-spacing:5px;color:var(--copper-dark);font-weight:700}
+.mag-chapter h2{font-size:27px;color:var(--tea);letter-spacing:1px;margin:12px 0 16px;font-weight:800;line-height:1.5}
+.mag-deck{font-size:16px;color:var(--muted);line-height:2.1;margin-bottom:24px}
+.mag-quad{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+.mag-quad .mq{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 20px;font-size:14px;color:var(--muted);line-height:1.85}
+.mag-quad .mq b{display:block;color:var(--tea);font-size:15.5px;margin-bottom:6px}
+.mag-side{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:16px}
+.mag-side .ms{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 18px}
+.mag-side .ms b{display:block;color:var(--copper-dark);font-size:13px;letter-spacing:2px;margin-bottom:8px}
+.mag-side .ms span{font-size:13.8px;color:var(--muted);line-height:1.85}
+.mag-steps{display:flex;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.mag-steps .ps{display:inline-flex;align-items:center;gap:10px;background:var(--copper-pale);border:1px solid var(--copper-light);border-radius:12px;padding:10px 16px;font-size:14px;color:var(--ink);font-weight:600}
+.mag-steps .ps b{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--copper);color:#fff;font-size:12.5px;flex-shrink:0}
+.mag-steps .ps-arrow{color:var(--copper);font-size:18px;padding:0 10px;font-weight:700}
+.mag-lead-line{font-size:16.5px;color:var(--tea);font-weight:700;text-align:center;letter-spacing:1px;margin:30px 0 6px;line-height:2}
+.mag-read{margin-top:18px;font-size:14.5px;color:var(--muted);line-height:1.9}
+.mag-read a{font-weight:700}
+.mag-rule{border:none;border-top:1px solid var(--line);max-width:120px;margin:0 auto}
+.dir-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.dir-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.dir-card b{color:var(--tea);font-size:16px;display:block;margin-bottom:8px}
+.dir-card span{font-size:13.8px;color:var(--muted);display:block;line-height:1.85}
+.dir-card a{font-size:13.5px;font-weight:700;display:inline-block;margin-top:10px}
+@media(max-width:600px){
+  .mag-quad,.mag-side,.dir-grid{grid-template-columns:1fr}
+  .mag-steps{flex-direction:column;align-items:stretch}
+  .mag-steps .ps-arrow{transform:rotate(90deg);align-self:center;padding:2px 0}
+  .mag-chapter h2{font-size:23px}
+}
+
 /* learn page · 按角色找路径 */
 .path-picker-sec{padding:56px 0 76px}
 .persona-tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px}
