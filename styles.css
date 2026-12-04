@@ -311,6 +311,26 @@ footer .meta{text-align:center;font-size:12.5px;color:rgba(245,242,237,.5);lette
 .cmp-light .cmp-row.new .cmp-node b{color:var(--copper-dark)}
 .cmp-light .cmp-arrow{color:var(--muted);font-size:19px;flex-shrink:0;align-self:center}
 .cmp-light .cmp-row.new .cmp-arrow{color:var(--copper)}
+/* learn page · 按角色找路径 */
+.path-picker-sec{padding:56px 0 76px}
+.persona-tabs{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px}
+.persona-opt{background:var(--paper);border:1px solid var(--line);color:var(--ink);border-radius:20px;padding:10px 20px;font-size:14.5px;cursor:pointer;letter-spacing:1px;transition:all .15s ease}
+.persona-opt:hover{border-color:var(--copper);color:var(--copper-dark)}
+.persona-opt.on{background:var(--tea);border-color:var(--tea);color:var(--warm)}
+.path-panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:32px 30px;max-width:860px;margin:0 auto;transition:opacity .15s ease}
+.path-panel .p-goal{font-size:17px;font-weight:700;color:var(--tea);margin-bottom:22px;letter-spacing:.5px}
+.path-panel .path-steps{display:flex;align-items:center;flex-wrap:wrap;gap:0;margin-bottom:24px}
+.path-panel .ps{display:inline-flex;align-items:center;gap:10px;background:var(--copper-pale);border:1px solid var(--copper-light);border-radius:12px;padding:10px 16px;font-size:14px;color:var(--ink);font-weight:600}
+.path-panel .ps b{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--copper);color:#fff;font-size:12.5px;flex-shrink:0}
+.path-panel .ps-arrow{color:var(--copper);font-size:18px;padding:0 10px;font-weight:700}
+.path-panel .path-cta{display:flex;flex-wrap:wrap;gap:14px}
+.path-panel .pl{display:inline-block;background:var(--tea);color:var(--warm);border-radius:18px;padding:9px 20px;font-size:14px;letter-spacing:.5px;font-weight:600}
+.path-panel .pl:hover{background:var(--tea-mid)}
+@media(max-width:600px){
+  .path-panel .path-steps{flex-direction:column;align-items:stretch}
+  .path-panel .ps-arrow{transform:rotate(90deg);align-self:center;padding:2px 0}
+}
+
 /* app page · 四种用法 */
 .user-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .user-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px 22px;transition:transform .18s ease,box-shadow .18s ease}

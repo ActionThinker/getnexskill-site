@@ -69,6 +69,29 @@
   </div>
 </section>
 
+<section id="path-picker" class="path-picker-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">YOUR PATH</div>
+      <h2>点你的角色。只看你的路。</h2>
+      <div class="rule"></div>
+      <p>五种身份，五条路径。选择之后，只呈现你要走的那条。</p>
+    </div>
+    <div class="persona-tabs" id="personaTabs">
+      <button class="persona-opt on" data-key="mgmt" data-track="cta_learn_path_mgmt">企业管理团队</button>
+      <button class="persona-opt" data-key="hr" data-track="cta_learn_path_hr">人力资源部门</button>
+      <button class="persona-opt" data-key="biz" data-track="cta_learn_path_biz">业务负责人 / 一线团队</button>
+      <button class="persona-opt" data-key="opc" data-track="cta_learn_path_opc">OPC 超级个体</button>
+      <button class="persona-opt" data-key="founder" data-track="cta_learn_path_founder">AI 创业者</button>
+    </div>
+    <div class="path-panel">
+      <div class="p-goal" id="pGoal"></div>
+      <div class="path-steps" id="pSteps"></div>
+      <div class="path-cta" id="pLinks"></div>
+    </div>
+  </div>
+</section>
+
 <section class="guide-body">
   <div class="wrap">
     <nav class="breadcrumb" aria-label="面包屑"><a href="/">首页</a> / <a href="learn.html">学习指南</a> / <span>学习路径总览</span></nav>
@@ -236,6 +259,74 @@
   </div>
 </footer>
 
+<script>
+(function () {
+  var PATHS = {
+    mgmt: {
+      goal: "你的目标：会做判断——值不值得投入、先做哪个场景、边界在哪里。",
+      steps: ["半天认知对齐", "场景判断与投入排序", "带走一张季度启动清单"],
+      links: [{t: "企业培训服务体系", h: "training.html"}, {t: "Buddy 应用（课后复训）", h: "app.html"}]
+    },
+    hr: {
+      goal: "你的目标：把培训组织对——不需要自己先成为 AI 专家。",
+      steps: ["需求诊断：对象、场景、验收", "选主题、定规模", "排期与准备（课件 5–7 天）", "验收与复训"],
+      links: [{t: "培训流程与案例", h: "training.html"}, {t: "课后复训应用", h: "app.html"}]
+    },
+    biz: {
+      goal: "你的目标：带着真实工作，做出明天就能用的成果。",
+      steps: ["选 1–2 个高频场景", "任务卡练通关", "作品带回岗位", "课后继续复训"],
+      links: [{t: "AI 办公提效", h: "ai-office-efficiency.html"}, {t: "企业智能体", h: "enterprise-agent.html"}, {t: "Vibe Coding", h: "vibe-coding.html"}]
+    },
+    opc: {
+      goal: "你的目标：把自己从重复工作里换出来。",
+      steps: ["办公提效：重复的交给 AI", "岗位智能体：固化工作流", "作品化：能展示、能接活"],
+      links: [{t: "6 门线上课（¥399 起）", h: "online.html"}]
+    },
+    founder: {
+      goal: "你的目标：做出产品、被客户找到、交付标准化。",
+      steps: ["Vibe Coding 做出产品", "GEO 让客户找到你", "智能体固化交付"],
+      links: [{t: "Vibe Coding 怎么学", h: "vibe-coding.html"}, {t: "GEO 怎么学", h: "geo-learning.html"}, {t: "企业智能体怎么落地", h: "enterprise-agent.html"}]
+    }
+  };
+  var tabs = document.getElementById("personaTabs");
+  function render(key) {
+    var p = PATHS[key];
+    document.getElementById("pGoal").textContent = p.goal;
+    var steps = document.getElementById("pSteps");
+    steps.innerHTML = "";
+    p.steps.forEach(function (s, i) {
+      if (i > 0) {
+        var a = document.createElement("span");
+        a.className = "ps-arrow";
+        a.setAttribute("aria-hidden", "true");
+        a.textContent = "→";
+        steps.appendChild(a);
+      }
+      var n = document.createElement("span");
+      n.className = "ps";
+      n.innerHTML = "<b>" + (i + 1) + "</b>" + s;
+      steps.appendChild(n);
+    });
+    var links = document.getElementById("pLinks");
+    links.innerHTML = "";
+    p.links.forEach(function (l) {
+      var a = document.createElement("a");
+      a.className = "pl";
+      a.href = l.h;
+      a.textContent = l.t + " →";
+      links.appendChild(a);
+    });
+  }
+  tabs.addEventListener("click", function (e) {
+    var b = e.target.closest(".persona-opt");
+    if (!b) return;
+    tabs.querySelectorAll(".persona-opt").forEach(function (x) { x.classList.remove("on"); });
+    b.classList.add("on");
+    render(b.getAttribute("data-key"));
+  });
+  render("mgmt");
+})();
+</script>
 <script src="track.js" defer></script>
 </body>
 </html>
