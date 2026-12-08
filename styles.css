@@ -293,7 +293,7 @@ footer .meta{text-align:center;font-size:12.5px;color:rgba(245,242,237,.5);lette
 .p-bar span:nth-child(2){background:var(--copper)}
 .p-bar span:nth-child(3){background:var(--tea)}
 .p-bar em{font-style:normal;margin-left:auto;font-size:12.5px;color:var(--muted);letter-spacing:1px}
-.preview-window img{width:100%;display:block}
+.preview-window img{width:100%;height:auto;display:block}
 .p-note{text-align:center;color:rgba(245,242,237,.65);font-size:13px;margin-top:14px;letter-spacing:1px}
 /* app page · L1–L4 真实界面切换 */
 .app-tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:0 0 18px}
