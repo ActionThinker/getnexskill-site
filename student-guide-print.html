@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>大学生 AI 学习成长指南 · 打印版</title>
+<style>
+  :root{--tea:#1E3D32;--tea-dark:#152D25;--copper:#C8853E;--copper-dark:#9A6228;--copper-light:#D9A35E;--copper-pale:#FBF6ED;--warm:#F5F2ED;--ink:#26221C;--muted:#5C6B64;--line:#E5DFD5}
+  *{box-sizing:border-box;margin:0;padding:0}
+  @page{size:A4;margin:10mm}
+  body{font-family:"PingFang SC","Microsoft YaHei","Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.55;font-size:9pt;background:#fff}
+  .page{width:190mm;min-height:277mm;page-break-after:always;position:relative}
+  .page:last-child{page-break-after:auto}
+  a{color:var(--tea);text-decoration:none}
+  h1{font-size:22pt;line-height:1.25;color:var(--tea);letter-spacing:.5px;margin:2mm 0 2mm}
+  h1 b{color:var(--copper-dark)}
+  h2{font-size:12.5pt;color:var(--tea);margin:4mm 0 2mm;letter-spacing:.5px}
+  .brand{font-size:7.5pt;letter-spacing:2px;color:var(--copper-dark);font-weight:700;border-bottom:2px solid var(--copper);padding-bottom:1.5mm}
+  .sub{font-size:9.5pt;color:#444;margin-bottom:3mm}
+  .hero-row{display:flex;gap:4mm;align-items:flex-start;margin-top:2mm}
+  .hero-main{flex:1}
+  .hero-box{width:62mm;border:1px solid var(--line);border-radius:2mm;padding:3mm;background:var(--warm)}
+  .hero-box b{display:block;font-size:9pt;color:var(--tea);margin-bottom:1.5mm}
+  .hero-box p{font-size:8pt;color:#555}
+  .hero-box ol{margin-left:4mm;font-size:8pt;color:#444;line-height:1.7}
+  .badges{display:flex;gap:2mm;flex-wrap:wrap;margin-top:2mm}
+  .badges span{font-size:7.5pt;border:1px solid var(--line);border-radius:3mm;padding:.5mm 2mm;color:#555}
+  .three{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5mm;margin-top:3mm}
+  .three div{border:1px solid var(--line);border-radius:2mm;padding:2.5mm;background:#fff}
+  .three b{display:block;color:var(--tea);font-size:10pt;margin-bottom:.8mm}
+  .three p{font-size:8pt;color:#555}
+  .weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm}
+  .week{border:1px solid var(--line);border-top:2.5px solid var(--copper);border-radius:0 0 2mm 2mm;padding:2.5mm;background:#fff}
+  .week .n{font-size:15pt;font-weight:800;color:var(--copper);line-height:1}
+  .week .tag{display:inline-block;font-size:7pt;color:var(--tea);background:var(--copper-pale);border:1px solid var(--copper-light);border-radius:2mm;padding:0 1.5mm;margin-left:1mm}
+  .week h3{font-size:9pt;color:var(--tea);margin:1.5mm 0 1mm;line-height:1.4}
+  .week p{font-size:7.5pt;color:#555;line-height:1.55}
+  .week .out{font-size:7pt;color:var(--copper-dark);border-top:1px dashed var(--line);padding-top:1mm;margin-top:1.5mm}
+  .works{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5mm}
+  .work{border:1px solid var(--line);border-radius:2mm;padding:2.5mm;background:#fff}
+  .work .t{font-size:7pt;color:var(--copper-dark);font-weight:800;letter-spacing:1px}
+  .work h3{font-size:9.5pt;color:var(--tea);margin:.8mm 0 1mm}
+  .work p{font-size:7.6pt;color:#555;line-height:1.6}
+  .work .say{font-size:7pt;color:var(--ink);background:var(--copper-pale);border-left:2px solid var(--copper-light);padding:1.2mm 1.5mm;margin-top:1.5mm;border-radius:0 1mm 1mm 0}
+  .tip{font-size:8pt;color:var(--copper-dark);font-weight:700;margin-top:2.5mm;text-align:center}
+  .prompts{display:grid;grid-template-columns:1fr 1fr;gap:1.1mm}
+  .prompt{border:1px solid var(--line);border-radius:1.5mm;padding:1.2mm 1.5mm;background:#fff;break-inside:avoid}
+  .prompt .h{font-size:7.2pt;font-weight:800;color:var(--tea);margin-bottom:.7mm}
+  .prompt .p{font-size:6.7pt;line-height:1.38;color:#333;background:var(--warm);padding:.8mm 1.2mm;border-radius:1mm}
+  .bottom{display:grid;grid-template-columns:1.15fr .85fr;gap:3mm;margin-top:2mm}
+  table{width:100%;border-collapse:collapse;font-size:6.9pt}
+  th{background:var(--tea);color:#fff;text-align:left;padding:1mm 1.3mm;font-size:6.8pt}
+  td{border-top:1px solid var(--line);padding:1mm 1.3mm;color:#444;vertical-align:top}
+  td:first-child{color:var(--tea);font-weight:700}
+  .pit{list-style:none;counter-reset:p;font-size:7pt;line-height:1.55}
+  .pit li{counter-increment:p;padding-left:5mm;position:relative;margin-bottom:.5mm}
+  .pit li::before{content:counter(p,decimal-leading-zero);position:absolute;left:0;color:var(--copper);font-weight:800;font-size:7pt}
+  .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:4mm;margin-top:1.5mm;border-top:1px solid var(--line);padding-top:1mm}
+  .foot .meta{font-size:6.4pt;color:#777;line-height:1.5}
+  .qr{text-align:center;flex-shrink:0}
+  .qr img{width:16mm;height:16mm;display:block}
+  .qr span{display:block;font-size:5.5pt;color:#777;margin-top:.5mm}
+  .start-box{margin-top:4mm;border:1px dashed var(--copper-light);border-radius:2mm;padding:3mm 4mm;background:var(--copper-pale)}
+  .start-box b{display:block;font-size:9pt;color:var(--tea);margin-bottom:2mm}
+  .fill-row{display:flex;align-items:baseline;gap:2mm;font-size:8pt;color:#555;margin-top:1.5mm}
+  .fill-row span{width:28mm;flex-shrink:0;color:var(--copper-dark);font-weight:700}
+  .fill-row i{flex:1;border-bottom:1px dotted #b9a98f;height:3mm}
+  .checkin{margin-top:2mm;border:1px solid var(--line);border-radius:2mm;padding:2mm 2.5mm;background:var(--warm)}
+  .checkin>b{display:block;font-size:9pt;color:var(--tea);margin-bottom:1.5mm}
+  .checkin-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm}
+  .checkin-grid div{font-size:7.4pt;color:#444;line-height:1.5}
+  .checkin-grid span{display:block;font-weight:800;color:var(--copper-dark);font-size:8pt}
+  .checkin p{font-size:7pt;color:#555;margin-top:1mm}
+  .notes{margin-top:2mm;border:1px dashed var(--line);border-radius:2mm;padding:2mm 2.5mm}
+  .notes b{display:block;font-size:8.5pt;color:var(--tea);margin-bottom:1mm}
+  .note-line{border-bottom:1px dotted #cfc6b8;height:4mm;margin-top:.8mm}
+  .challenges{display:grid;grid-template-columns:1fr 1fr;gap:1mm 3mm;margin-top:1.2mm}
+  .challenge{border-bottom:1px solid var(--line);padding:.8mm 0;font-size:6.8pt;color:#444;line-height:1.38}
+  .challenge b{display:block;font-size:7.6pt;color:var(--tea);margin-bottom:.3mm}
+  .challenge span{color:#666}
+  .portfolio{display:grid;grid-template-columns:repeat(4,1fr);gap:2mm;margin-top:1.5mm}
+  .portfolio div{border:1px solid var(--line);border-radius:1.5mm;padding:1.2mm;font-size:6.8pt;color:#555;line-height:1.4}
+  .portfolio b{display:block;font-size:7.6pt;color:var(--tea);margin-bottom:.4mm}
+  .case-six{display:flex;gap:1.5mm;flex-wrap:wrap;margin-top:1.5mm}
+  .case-six span{font-size:7pt;color:var(--copper-dark);background:var(--copper-pale);border:1px solid var(--copper-light);border-radius:1.5mm;padding:.3mm 1.5mm}
+</style>
+</head>
+<body>
+
+<!-- ═════════ PAGE 1 ═════════ -->
+<div class="page">
+  <div class="brand">GETNEXSKILL · 大学生 AI 学习成长指南 · 2026</div>
+  <div class="hero-row">
+    <div class="hero-main">
+      <h1>4 周，做出 <b>3 件</b><br>能写进简历的<b>作品</b></h1>
+      <p class="sub">不收藏教程，不买证书。用 AI 解决真实问题，把过程做成作品和案例，让作品替你背书。</p>
+      <div class="badges"><span>免费指南</span><span>无需留手机号</span><span>可打印 / 可转发</span></div>
+    </div>
+    <div class="hero-box">
+      <b>这份指南只做三件事</b>
+      <ol>
+        <li>给你一条 4 周路线</li>
+        <li>给你 3 件作品 + 1 份作品集的做法</li>
+        <li>给你 8 个真实课题 + 10 个校园模板</li>
+      </ol>
+      <p style="margin-top:1.5mm">不需要付费，也能开始。</p>
+    </div>
+  </div>
+
+  <h2>先说实话：企业看你「解决过什么问题」</h2>
+  <div class="three">
+    <div><b>会定义问题</b><p>把真实问题拆成目标、约束、验收标准。</p></div>
+    <div><b>会人机协作</b><p>知道什么交给 AI、什么自己判断、怎么迭代。</p></div>
+    <div><b>会证明结果</b><p>用作品、数据、反馈、复盘证明自己做过。</p></div>
+  </div>
+
+  <h2>4 周路线：每周只做一件事，但要做完</h2>
+  <div class="weeks">
+    <div class="week"><div class="n">W1 <span class="tag">会用</span></div><h3>跑通 3 个日常任务</h3><p>资料整理、邮件/消息、课堂/会议笔记，建立 AI 工作台。</p><div class="out">产出：3 个可复用提示词</div></div>
+    <div class="week"><div class="n">W2 <span class="tag">会做</span></div><h3>做完 1 个真实课题</h3><p>从 8 个真实挑战课题里选一个，用 AI 从 0 到 1 完成。</p><div class="out">产出：1 份真实成果 + 过程记录</div></div>
+    <div class="week"><div class="n">W3 <span class="tag">会证明</span></div><h3>整理成 1 张案例卡</h3><p>问题、方案、AI 用法、结果、证据、复盘。</p><div class="out">产出：1 张案例卡</div></div>
+    <div class="week"><div class="n">W4 <span class="tag">会背书</span></div><h3>做成个人作品集</h3><p>组合 3 件作品，准备 3 个能讲 3 分钟的面试故事。</p><div class="out">产出：1 份作品集 + 3 个面试故事</div></div>
+  </div>
+
+  <h2>面试时，拿得出手的 3 件东西 + 1 份作品集</h2>
+  <div class="works">
+    <div class="work"><div class="t">作品 01</div><h3>真实课题成果</h3><p>课程研究、实习任务、社团项目、校园调研；有真实用户、数据或反馈。</p><div class="say"><b>面试怎么讲：</b>我发现了一个真实问题，用 AI 做了方案，并拿到了反馈。</div></div>
+    <div class="work"><div class="t">作品 02</div><h3>AI 协作案例卡</h3><p>问题、方案、AI 怎么用、结果、证据、复盘；重点是你的判断。</p><div class="say"><b>面试怎么讲：</b>我知道 AI 在哪一步有用、哪一步需要我判断。</div></div>
+    <div class="work"><div class="t">作品 03</div><h3>个人 AI 作品集</h3><p>3–5 个案例，按目标岗位或方向组织；一页能看完，每个能讲 3 分钟。</p><div class="say"><b>面试怎么讲：</b>这是我的作品集，每个案例都来自真实任务。</div></div>
+  </div>
+  <div class="tip">不要写「熟练使用 AI」。拿作品、案例和证据说话。作品即背书。</div>
+
+  <div class="bottom">
+    <div>
+      <h2 style="margin-top:0">工具怎么选</h2>
+      <table>
+        <tr><th>你要做的事</th><th>可以先用</th><th>备注</th></tr>
+        <tr><td>读资料 / 写提纲 / 面试</td><td>豆包 / DeepSeek / Kimi / 通义 / ChatGPT</td><td>免费或低价就够用；先熟一个。</td></tr>
+        <tr><td>办公文档 / 表格 / 会议</td><td>你手边的办公 AI（有哪个用哪个）</td><td>有账号就用；没有不影响方法。</td></tr>
+        <tr><td>做网页 / 小工具</td><td>TRAE 等 AI 编程工具</td><td>把想法做成能演示的作品。</td></tr>
+        <tr><td>做图 / 海报</td><td>即梦 / Canva AI 等</td><td>先能用，再好看。</td></tr>
+      </table>
+    </div>
+    <div>
+      <h2 style="margin-top:0">比「学不会」更常见的 8 个坑</h2>
+      <ol class="pit">
+        <li>收藏 100 个教程，不如做完 1 个真实课题。</li>
+        <li>只学提示词技巧，不做作品。</li>
+        <li>只堆证书，没有作品和案例。</li>
+        <li>让 AI 代写整篇论文/作业，面试一问就露馅。</li>
+        <li>把隐私、公司数据、他人信息贴进 AI。</li>
+        <li>相信任何「保证结果」的承诺。</li>
+        <li>做完不复盘，下次从零开始。</li>
+        <li>把 AI 输出直接交上去，不检查事实和引用。</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="start-box">
+    <b>现在就开始：写下你这周要做的 1 个真实课题</b>
+    <div class="fill-row"><span>真实问题</span><i></i></div>
+    <div class="fill-row"><span>我要用的工具</span><i></i></div>
+    <div class="fill-row"><span>我要交出的成果</span><i></i></div>
+  </div>
+</div>
+
+<!-- ═════════ PAGE 2 ═════════ -->
+<div class="page">
+  <div class="brand">GETNEXSKILL · 大学生 AI 学习成长指南 · 2026</div>
+  <h2 style="margin-top:3mm">10 个能直接用的校园场景模板</h2>
+  <p style="font-size:7.8pt;color:#555;margin-bottom:2mm">把【】里的内容换成你的材料；先让 AI 问你 3 个问题，再开始做。</p>
+  <div class="prompts">
+    <div class="prompt"><div class="h">01 · 读资料</div><div class="p">你是我的学习助教。请阅读以下材料【粘贴】，输出：5 个核心观点、3 个争议点、1 个可以写成论文/报告的选题；每条注明材料依据。</div></div>
+    <div class="prompt"><div class="h">02 · 写提纲</div><div class="p">我的题目是【题目】，专业是【专业】。请给我 3 种论文/报告结构，每种列出论点、需要的证据、可能的反驳。不要替我写正文。</div></div>
+    <div class="prompt"><div class="h">03 · 实习周报</div><div class="p">我是【岗位】实习生。本周做了【事项】，遇到【问题】，下周计划【计划】。请整理成周报：成果、问题、下周计划、需要支持；语气简洁、不夸大。</div></div>
+    <div class="prompt"><div class="h">04 · 简历定制</div><div class="p">这是岗位 JD【粘贴】和我的经历【粘贴】。请列出岗位最看重的 5 项能力，把我的经历改写成 3 条 bullet（动作、方法、结果）；缺失的能力单独列出。</div></div>
+    <div class="prompt"><div class="h">05 · 面试准备</div><div class="p">根据这份 JD【粘贴】和我的简历【粘贴】，生成 10 个可能的面试问题，每个给一个 STAR 回答框架；再给 3 个追问。</div></div>
+    <div class="prompt"><div class="h">06 · 社团招新</div><div class="p">我们是【社团】，招新对象是【人群】。请给出：一句招新主张、3 版海报文案、一场 30 分钟招新说明会流程、分工表。</div></div>
+    <div class="prompt"><div class="h">07 · 竞赛材料</div><div class="p">我们的竞赛题目是【题目】，团队【人数】人，周期【时间】。请拆成：问题定义、方案、证据、分工、时间表、风险。</div></div>
+    <div class="prompt"><div class="h">08 · 小组作业</div><div class="p">我们小组要做【任务】，【人数】人，截止【日期】。请拆成可执行任务，按人分工，并给一个 15 分钟会议议程和验收清单。</div></div>
+    <div class="prompt"><div class="h">09 · 邮件沟通</div><div class="p">我要给【对象】发一封【目的】的邮件，背景是【背景】。请写 3 个版本：正式、简洁、温和；不要过度道歉，不要模板腔。</div></div>
+    <div class="prompt"><div class="h">10 · 信息整理</div><div class="p">我有以下链接/截图/笔记【粘贴】。请整理成一页摘要：是什么、关键数据、对我的用处、下一步行动；标注不确定的信息。</div></div>
+  </div>
+  <p style="font-size:7.6pt;color:var(--copper-dark);font-weight:700;margin:2mm 0 0">使用原则：把 AI 当实习生，不当枪手。你负责判断、选择和最终表达。</p>
+
+  <h2>8 个真实挑战课题（任选一个开始）</h2>
+  <p style="font-size:7.4pt;color:#555;margin-bottom:1mm">选题原则：真实用户、真实数据、真实反馈、可验证结果。不要做假想题。</p>
+  <div class="challenges">
+    <div class="challenge"><b>01 校园服务流程优化</b><span>访谈 5 人 → 画流程 → 找 1 个卡点 → AI 做方案/原型/问卷；产出：建议 + 原型 + 反馈。</span></div>
+    <div class="challenge"><b>02 课程 / 毕业研究</b><span>AI 做文献综述、研究设计、问卷、数据清洗、图表；产出：报告/论文初稿 + 数据证据。</span></div>
+    <div class="challenge"><b>03 实习业务问题</b><span>客户反馈分类、周报自动化、竞品调研；产出：分析报告/小工具 + 业务反馈。</span></div>
+    <div class="challenge"><b>04 社团招新 / 活动</b><span>用户调研、定位、海报文案、流程、复盘；产出：招新方案 + 物料 + 数据。</span></div>
+    <div class="challenge"><b>05 校园调研</b><span>设计问卷、采样、清洗、分析、写洞察；产出：调研报告 + 数据。</span></div>
+    <div class="challenge"><b>06 竞赛 / 创新项目</b><span>问题定义、方案、证据、原型、路演；产出：项目方案 + 原型 + 路演材料。</span></div>
+    <div class="challenge"><b>07 个人求职</b><span>岗位研究、能力差距、简历、面试题库、作品集；产出：定制简历 + 作品集 + 面试故事。</span></div>
+    <div class="challenge"><b>08 为社团 / 班级做小工具</b><span>报名、排班、资料整理；产出：可用的工具 + 使用反馈。</span></div>
+  </div>
+
+  <h2>把 3 件作品，做成 1 份个人 AI 作品集</h2>
+  <div class="portfolio">
+    <div><b>01 封面</b>姓名 / 方向 / 一句话主张：我想用 AI 解决哪类问题。</div>
+    <div><b>02 3–5 个案例</b>每个 1 页：问题、方案、AI 用法、结果、证据、复盘。</div>
+    <div><b>03 证据页</b>数据、截图、用户反馈、导师评价、公开链接。</div>
+    <div><b>04 结尾</b>我的 AI 工作流 / 下一步计划。</div>
+  </div>
+  <div class="case-six"><span>问题</span><span>方案</span><span>AI 用法</span><span>结果</span><span>证据</span><span>复盘</span></div>
+  <p style="font-size:7pt;color:#555;margin-top:1mm">背书原则：真作品 &gt; 证书；用户反馈 &gt; 自夸；公开链接 &gt; 口头描述；复盘 &gt; 堆功能。</p>
+
+  <div class="checkin">
+    <b>4 周打卡表</b>
+    <div class="checkin-grid">
+      <div><span>W1 会用</span>□ 3 个日常任务<br>□ 3 个可复用提示词</div>
+      <div><span>W2 会做</span>□ 1 个真实课题<br>□ 1 份真实成果 + 过程记录</div>
+      <div><span>W3 会证明</span>□ 1 张案例卡<br>□ 能讲清问题/方案/证据</div>
+      <div><span>W4 会背书</span>□ 1 份作品集<br>□ 3 个面试故事</div>
+    </div>
+    <p>复盘三问：这周解决了谁的什么问题？AI 在哪一步有用？下次怎么做得更好？</p>
+  </div>
+
+
+
+  <div class="foot">
+    <div class="meta">GetNexSkill · 把课练成本事 · ActionThinker 出品<br>本指南是学习方法参考，不承诺录用或收入结果；学习效果取决于练习投入。<br><a href="https://getnexskill.com/student-guide.html">在线版 / 下载：getnexskill.com/student-guide.html</a> · 更新于 2026-12-08</div>
+    <div class="qr"><img src="assets/student-guide/qr-student-guide.png" alt="扫码打开大学生 AI 学习成长指南"><span>扫码打开 / 转发</span></div>
+  </div>
+</div>
+
+</body>
+</html>

@@ -70,6 +70,8 @@ Disallow: /
 # ── NOINDEX AREA ──
 User-agent: *
 Disallow: /course/
+Disallow: /student-guide-print.html
+Disallow: /student-guide-og.html
 
 # ── DEFAULT ──
 User-agent: *
